@@ -1,7 +1,7 @@
-/* Hallmark · redesign: restyle · scope: app · tokens in ../assets/base.css · waived: #cv is the printed document, its colours are content */
+/* Tokens in ../assets/base.css · waived: #cv is the printed document, its colours are content */
 .sira{grid-template-columns:minmax(300px,430px) minmax(0,1fr);align-items:start;max-width:1400px}.editor,form{display:grid;gap:16px}
 #actions select{width:auto}#actions input[type=color]{width:46px;height:42px;padding:4px;border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
-fieldset{display:grid;gap:12px;border:1px solid var(--line);background:var(--surface);border-radius:var(--r);padding:16px;min-width:0}legend{font-weight:700;padding-inline:8px}
+fieldset{display:grid;gap:12px;border:1px solid var(--line);background:var(--surface);border-radius:var(--r);padding:16px;min-width:0}legend{font-weight:600;padding-inline:8px}
 .entry{display:grid;gap:8px;border-bottom:1px solid var(--line);padding-bottom:12px}.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}textarea{resize:vertical;min-height:80px}
 .paper{overflow:auto;position:sticky;top:12px}
 #cv{--accent:#1d63b8;background:#fff;color:#1b2430;width:100%;max-width:794px;min-height:1123px;margin:auto;padding:52px 56px;border:1px solid var(--line);font-size:15px;overflow-wrap:anywhere}
